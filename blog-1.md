@@ -25,7 +25,7 @@ Introduced in TypeScript 3.0, the `unknown` type is the type-safe counterpart to
 let responseData: unknown = "Success!";
 
 // TypeScript error: Object is of type 'unknown'.
-// console.log(responseData.length); 
+// console.log(responseData.length);
 ```
 
 By forcing you to verify the type before using it, `unknown` ensures that your code remains safe and predictable, even when handling data from external sources.
@@ -50,7 +50,7 @@ function processInput(input: unknown) {
 }
 
 processInput("hello"); // Output: HELLO
-processInput(42.123);  // Output: 42.12
+processInput(42.123); // Output: 42.12
 ```
 
 In the example above, `typeof input === "string"` acts as a type guard. Inside the `if` block, TypeScript automatically "narrows" the type of `input` from `unknown` to `string`, allowing us to safely call `.toUpperCase()`.
